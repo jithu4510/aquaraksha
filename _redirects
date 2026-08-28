@@ -1,0 +1,5 @@
+# SPA fallback for Netlify / Cloudflare Pages.
+#
+# The site uses client-side routing, so a direct request for /dashboard must
+# still be served index.html rather than returning 404.
+/*  /index.html  200
